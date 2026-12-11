@@ -2,7 +2,7 @@
 
 Swift is a descriptive, fast language.
 
-## Features
+## Feature
 
 Your browser doesn't support md in Swift.
 
